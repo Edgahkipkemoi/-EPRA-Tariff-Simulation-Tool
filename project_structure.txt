@@ -1,0 +1,29 @@
+EPRA Tariff Simulation Tool - Project Structure
+================================================
+
+tariff-simulation/
+├── backend/
+│   ├── app.py                 # Flask main app
+│   ├── requirements.txt        # Python dependencies
+│   ├── models/
+│   │   ├── household.py       # Household data model
+│   │   ├── equity_model.py    # Multi-factor equity classification
+│   │   └── tariff_engine.py   # Tariff simulation logic
+│   ├── data/
+│   │   ├── synthetic_data.py  # Generate synthetic households
+│   │   └── households.db      # SQLite database
+│   └── routes/
+│       ├── api.py            # API endpoints
+│       └── analysis.py       # Analysis & insights
+├── frontend/
+│   ├── package.json
+│   ├── src/
+│   │   ├── App.tsx
+│   │   ├── components/
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── TariffSimulator.tsx
+│   │   │   ├── EquityAnalysis.tsx
+│   │   │   └── Charts.tsx
+│   │   └── index.tsx
+│   └── public/
+└── README.md
